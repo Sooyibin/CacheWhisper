@@ -1,5 +1,5 @@
 # CacheWhisper
 
-official implementation of AAAI 2027 paper: CacheWhisper: Efficient Latent Communication for Multi-LLM Collaboration via Cache Sketch Sharing
+Official implementation of AAAI 2027 paper *CacheWhisper: Efficient Latent Communication for Multi-LLM Collaboration via Cache Sketch Sharing*.
 
-updated soon
+Updated soon...
